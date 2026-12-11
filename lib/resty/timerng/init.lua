@@ -280,7 +280,7 @@ function _M.new(options)
 
         -- restart the thread after every n jobs have been run
         restart_thread_after_runs = options
-            and options.restart_thread_after_runsor
+            and options.restart_thread_after_runs
             or constants.DEFAULT_RESTART_THREAD_AFTER_RUNS,
 
         -- number of timer will be created by OpenResty API
